@@ -13,3 +13,4 @@ Current examples:
 
 - `sample-requirements.md`: sample discovery input
 - `sample-output.md`: expected AI-ready MVP/POC spec style
+- `resilience-hub-os-sdd.md`: Chinese annotated SDD example for a resilience venue operations product
