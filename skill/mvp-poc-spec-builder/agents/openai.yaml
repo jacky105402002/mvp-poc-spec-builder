@@ -1,0 +1,4 @@
+interface:
+  display_name: "MVP/POC Spec Builder"
+  short_description: "Turn early product requirements into AI-ready MVP/POC specs."
+  default_prompt: "Transform these collected requirements into an AI-ready MVP/POC product specification that can guide SDD, UI wireframes, static MVP generation, data modeling, backend assumptions, and productization planning."

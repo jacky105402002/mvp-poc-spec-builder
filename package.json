@@ -1,0 +1,20 @@
+{
+  "name": "mvp-poc-spec-builder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codex skill and demo for turning early product requirements into AI-ready MVP/POC specs.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-skill.mjs",
+    "demo": "node scripts/show-demo.mjs"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "mvp",
+    "poc",
+    "sdd",
+    "product-spec"
+  ],
+  "license": "MIT"
+}
